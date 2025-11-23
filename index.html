@@ -1,0 +1,111 @@
+<!doctype html>
+<head>
+  <meta charset="utf-8">
+  <title>Авторський сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#">DANYA</a>
+      <nav aria-label="Головне меню">
+        <ul class="nav">
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#portfolio">Портфоліо</a></li>
+          <li><a href="#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <h1>Досвід, стиль та ідеї</h1>
+          <p>Преміальне портфоліо з сучасним дизайном, плавними анімаціями і чіткою подачею робіт.</p>
+          <a class="btn" href="#portfolio">Дивитись роботи</a>
+        </div>
+        <div class="hero-media">
+          <img src="d.jpg" alt="Фото автора" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="wrap">
+        <h2>Про мене</h2>
+        <div class="grid about-grid">
+          <div class="card glass">
+            <p>Привіт! Я — Даня. Створюю проєкти з душею: фото, дизайн та невеликі цифрові продукти. Працюю над кожним завданням ретельно і з відчуттям стилю.</p>
+          </div>
+          <div class="card stats">
+            <ul>
+              <li><strong>5+</strong><span>проєктів</span></li>
+              <li><strong>1</strong><span>місто</span></li>
+              <li><strong>Постійний</strong><span>ріст</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section reveal">
+      <div class="wrap">
+        <h2>Портфоліо</h2>
+        <div class="portfolio-grid">
+          <article class="work-card">
+            <a href="https://www.olx.ua/uk/uslugi/stroitelstvo-otdelka-remont/santehnika-kommunikatsii/uzhgorod/?srsltid=AfmBOor4sBZv7BtAAIDbjSV7wEvQd0olN8OqlMKlvKZrfbA0M0df4DvA">
+            <img src="images.jpg" alt="Робота 1">
+            </a>
+            <div class="work-meta"><h3>Робота 1</h3></div>
+          </article>
+
+          <article class="work-card">
+            <a href="https://www.work.ua/jobs-uzhhorod-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/">
+              <img src="img.jpg" alt="Робота 2">
+            </a>
+            <div class="work-meta"><h3>Робота 2</h3></div>
+          </article>
+
+          <article class="work-card">
+            <a href="https://www.olx.ua/uk/rabota/proizvodstvo-energetika/svarshchik/uzhgorod/?gad_campaignid=21723364796&gad_source=1&gclid=Cj0KCQiAiebIBhDmARIsAE8PGNL7yNdxXpA_8FagHIM4AfIGKUFgjUM8k_yEjh5KHxyrRpoHJq2-fDsaAvQLEALw_wcB&utm_campaign=jobs-production-and-energy-%5Bru%5D-shd-maxclick-ukraine-np-ads-web-%5Bd%5D&utm_content=168422788275&utm_id=21723364796&utm_medium=cpc&utm_source=google">
+            <img src="svarshchik-1.jpg" alt="Робота 3">
+            </a>
+            <div class="work-meta"><h3>Робота 3</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="wrap">
+        <h2>Контакти</h2>
+        <div class="contact-grid">
+          <div class="contact-card glass">
+            <p>Телефон: <a href="tel:+380662798568">+380 66 279 85 68</a></p>
+            <p>Email: <a href="mailto:xddd6620@gmail.com">xddd6620@gmail.com</a></p>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <input type="text" name="name" placeholder="Ваше ім'я" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="message" placeholder="Повідомлення" required></textarea>
+            <button type="submit" class="btn">Відправити</button>
+            <div id="formMessage" aria-live="polite" class="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2025 Авторський сайт</p>
+      <p>Всі права НЕ захищені (we're to broke for ts🥀😞)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
